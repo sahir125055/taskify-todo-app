@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Taskify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>Taskify</h2>
+    <div id="minimizedDisplay" class="minimized-sw"></div>
+  </div>
+
+  <div class="container">
+  <div class="input-section">
+    <input type="text" id="taskInput" placeholder="Enter task..." onkeypress="handleKey(event)">
+    <button onclick="addTask()" class="add-btn">Add</button>
+  </div>
+  <p id="taskCount"></p>
+  <div class="emoji-bar">🏃✏️🍜🏋️‍♂️🚿💻</div>
+</div>
+    <p id="taskCount"></p>
+    
+  </div>
+   <div class="task-area">
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Task</th>
+          <th>Priority</th>
+          <th>Done</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="taskList"></tbody>
+    </table>
+  </div>
+</div>
+
+  
+  </div>
+</div>
+
+  <div class="tools-wrapper">
+    <button class="tools-btn">Clock 🕒 </button>
+    <div class="tools-content">
+      <div class="tool-section">
+        <h3 id="liveClock">00:00:00</h3>
+      </div>
+      <hr>
+      <div class="tool-section">
+        <h4>Stopwatch</h4>
+        <p id="swDisplay">00:00</p>
+        <div class="sw-controls">
+          <button onclick="startStopwatch()" id="swStartBtn">Start</button>
+          <button onclick="resetStopwatch()" id="swResetBtn">Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button id="themeBtn" onclick="toggleDark()">🌙 Dark Mode</button>
+<div id="dateDisplay" class="date-footer"></div>
+
+<script src="script.js"></script>
+</body>
+  <script src="script.js"></script>
+</body>
+</html>
